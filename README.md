@@ -1,6 +1,7 @@
 # Basic-Calculator-JavaScript
 ## Overview
-A very basic calculator that can take two user-inputted numbers and either add , subtract, multiply or divide them based on user choice, with the result being displayed on the page.
+A very basic calculator that can take two user-inputted numbers and either add , subtract, multiply or divide them based on user choice, with the result being displayed on the page.<br>
+A preview of what this project looks like when deployed can be viewed on Vercel at this link: https://basic-calculator-mu-self.vercel.app/
 
 ## Tech Stack
 - HTML5
